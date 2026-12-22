@@ -1,4 +1,6 @@
-# Davvid’s Ebapoy Philosophy Theory & Applications
+# 超越智慧极限参照系智慧学原理与应用
+
+Davvid’s Ebapoy Philosophy Theory & Applications
 
 ## 甲零国际 verA Zero Internationalo
 
