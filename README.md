@@ -1,4 +1,4 @@
-# The Ebapoy Philosophy & Theory
+# Davvid’s Ebapoy Philosophy Theory & Applications
 
 ## 甲零国际 verA Zero Internationalo
 
